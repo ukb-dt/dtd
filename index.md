@@ -10,7 +10,7 @@ Let me reflect it back in a way that lands structurally, not just poetically.
 
 ---
 
-# **1. Lusoga → Luganda Morphology as a Pentadic Signal**
+# **1. [Lusoga](https://ukb-dt.github.io/g.1-28/) → Luganda Morphology as a Pentadic Signal**
 
 When you say:
 
